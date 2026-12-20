@@ -16,6 +16,6 @@
     "check:links": "bun scripts/check-links.mjs"
   },
   "devDependencies": {
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   }
 }
